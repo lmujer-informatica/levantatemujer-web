@@ -7,27 +7,6 @@
   "heroImagen": "/uploads/imagenes/noticia-la-paz-expone.jpeg",
   "noticias": [
     {
-      "id": 1,
-      "fecha": "2026-08-01",
-      "titulo": "La Fundación Levántate Mujer se une a la jornada de prevención contra la violencia sexual y la trata",
-      "descripcion": "En el marco del Día de Solidaridad con Víctimas de Violencia Sexual, la Fundación participó en la caminata y feria educativa en Senkata 79 (Distrito 8 de El Alto).",
-      "imagen": "/uploads/imagenes/noticia-senkata-agosto.jpeg",
-      "colorTema": "#2C8E9E",
-      "parrafos": [
-        "En fiel sintonía con la misión de acoger, proteger y restituir la dignidad de las personas más vulnerables —carisma heredado de la Congregación de Nuestra Señora de la Caridad del Buen Pastor—, la Fundación Levántate Mujer Sartasim Warmi El Alto tuvo una destacada participación en la Caminata y Feria Educativa realizada en conmemoración al «Día de Solidaridad con Niñas, Niños y Adolescentes Víctimas de Violencia Sexual» (recordado oficialmente cada 9 de agosto).",
-        "La actividad se llevó a cabo el pasado 1 de agosto en las instalaciones del Coliseo de Senkata 79, un punto neurálgico del Distrito 8 de la ciudad de El Alto. El encuentro fue el resultado de un esfuerzo de articulación interinstitucional organizado junto a la Casa Kusisiña y la Red Interinstitucional Contra la Violencia del Distrito 8, logrando convocar a vecinos, familias, líderes locales y diversas organizaciones sociales comprometidas con la protección de la infancia.",
-        "Acción comunitaria y prevención en el territorio",
-        "Esta movilización pública se enmarcó formalmente en el desarrollo del proyecto «Fortalecimiento del sistema de Atención y Prevención Contra la Trata de Personas en Bolivia», una iniciativa que busca sensibilizar a la población y consolidar redes de protección social efectivas en las zonas urbanas de mayor vulnerabilidad.",
-        "Durante la jornada, el equipo técnico multidisciplinario de la Fundación Levántate Mujer Sartasim Warmi El Alto desplegó una labor de sensibilización e información a través de la entrega de material didáctico y herramientas conceptuales enfocadas en la detección temprana y prevención del abuso sexual infantil, así como de los delitos de trata de personas y tráfico ilícito de migrantes.",
-        "El valor fundamental del voluntariado juvenil",
-        "Un aspecto central de la participación de la Fundación fue la presencia activa de la brigada de jóvenes «Guardianes Antiviolencia y Trata de Personas». Este grupo de brigadistas comunitarios, formados bajo los principios de empatía, justicia social y buen trato que promueve la espiritualidad del Buen Pastor, desempeñó un rol protagónico al liderar dinámicas participativas con los asistentes, transmitiendo un mensaje claro de alerta, solidaridad y esperanza entre sus pares.",
-        "El trabajo de la brigada refleja la apuesta estratégica de la Fundación por empoderar a la propia juventud de El Alto, convirtiéndola en un agente de cambio capaz de vigilar, proteger y denunciar situaciones que pongan en riesgo la integridad física y emocional de la niñez en sus propios barrios y colegios.",
-        "Una alianza continua por la defensa de los derechos humanos",
-        "Inspirada en el enfoque del Buen Pastor, que concibe el servicio social no solo como una asistencia, sino como un acto profundo de amor, restitución de derechos y transformación social, la Fundación Levántate Mujer valoró de manera muy especial el compromiso demostrado por las organizaciones aliadas, las autoridades locales y la comunidad en general.",
-        "Con este tipo de acciones públicas y territoriales, la Fundación Levántate Mujer reafirma su labor constante en la ciudad de El Alto, consolidándose como un referente en la defensa irrestricta de los derechos humanos y en la construcción de entornos seguros, compasivos y libres de cualquier forma de violencia para las futuras generaciones."
-      ]
-    },
-    {
       "id": 2,
       "fecha": "2026-08-09",
       "titulo": "En el Día Nacional de la Solidaridad con las víctimas de agresiones sexuales: La Fundación se suma a la marcha de sensibilización en Sucre",
